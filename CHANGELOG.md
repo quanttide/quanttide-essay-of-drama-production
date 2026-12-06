@@ -13,3 +13,4 @@
 ### 新增
 
 - 仓库初始化：README、CHANGELOG 与许可
+- 迁入《先预演后渲染：本地低保真生成与云端高保真重绘的两段式视频工作流提案》（自 quanttide-essay-of-creative-work，影视制作札记归本仓）
